@@ -1,0 +1,17 @@
+{
+  "name": "Personal Life & Study OS",
+  "short_name": "PersonalOS",
+  "description": "Quản lý thói quen, Gym/Thể thao, Pomodoro, Chi tiêu, Lịch & Study Hub",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%234f46e5'/%3E%3Ctext x='96' y='124' font-size='84' font-family='system-ui,sans-serif' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EOS%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
